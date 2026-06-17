@@ -134,11 +134,11 @@ O projeto utiliza técnicas de Machine Learning para identificar padrões em um 
 ### Clonar o Repositório
 
 ```bash
-git clone https://github.com/seu-usuario/seu-repositorio.git
+git clone https://github.com/fernandodinizs/ia-vehicle-price-prediction.git
 ```
 
 ```bash
-cd seu-repositorio
+cd ia-vehicle-price-prediction
 ```
 
 ---
